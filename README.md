@@ -1,4 +1,4 @@
-#COMPARACIÓN DE MODELOS ESTADÍSTICOS, MACHINE LEARNING Y DEEP LEARNING PARA LA PREDICCIÓN DEL PRODUCTO BRUTO INTERNO SECTORIAL DEL PERÚ
+# COMPARACIÓN DE MODELOS ESTADÍSTICOS, MACHINE LEARNING Y DEEP LEARNING PARA LA PREDICCIÓN DEL PRODUCTO BRUTO INTERNO SECTORIAL DEL PERÚ
 
 > **Plantilla del proyecto aplicado – Inteligencia Artificial (Especialización en Ciencia de Datos, UPeU).**
 > Reemplacen todo lo que está entre `< >` y borren los bloques de instrucciones (las líneas que empiezan con `>`) a medida que completen cada sección.
