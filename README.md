@@ -51,8 +51,8 @@ La investigación tiene cuatro aportes:
 
 > ¿Cómo sabremos que la solución funciona (métricas de éxito)?
 Se recomienda utilizar dos grupos de métricas:
-A. Métricas de precisión predictiva
-
+A. Métricas de precisión predictiva: MAE, RMSE, MAPE, sMAPE, MASE.
+B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para diferentes horizontes: 1, 3, 6 y 12 meses.
 
 **PEAS del agente/aplicación**
 
@@ -63,9 +63,9 @@ A. Métricas de precisión predictiva
 ## 2. Artículo científico base (CP1 · validado por el profesor)
 > Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
 
-- **Referencia:** <Autor, A. et al. Título. Venue, año. https://...>
-- **Idea central:** <...>
-- **Qué reproducimos o adaptamos:** <...>
+- **Referencia:** <Makridakis, S., Spiliotis, E., & Assimakopoulos, V. (2020). The M4 Competition: 100,000 time series and 61 forecasting methods. International Journal of Forecasting, 36(1), 54–74. https://...>
+- **Idea central:** <La investigación compara 61 métodos de pronóstico aplicados a 100 000 series temporales de diferentes frecuencias, incluyendo métodos estadísticos y técnicas de aprendizaje automático.>
+- **Qué reproducimos o adaptamos:** <En lugar de evaluar series temporales de diferentes dominios, se utilizarán series económicas correspondientes a los sectores productivos del Perú.>
 
 ## 3. Datos (CP2)
 > Fuente, licencia, tamaño, partición (entrenamiento/validación/prueba), preprocesamiento y riesgos (privacidad, sesgos).
