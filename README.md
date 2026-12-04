@@ -5,16 +5,54 @@
 
 | | |
 |---|---|
-| **Grupo** | gXX |
-| **Integrantes** | <Nombre 1 (@usuario1)>, <Nombre 2 (@usuario2)> |
-| **Cliente** | <real o ficticio; si usan una propuesta de caso del profesor, indíquenlo> |
+| **Grupo** | G9 |
+| **Integrantes** | <Richard Fernández (@richardfernandezv-git)> |
+| **Cliente** | <Real> |
 | **Modalidad** | <texto / imagen / multimodal> |
-| **Estado** | CP1 ☐ · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
+| **Estado** | CP1 X · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
 
 ## 1. Problema y cliente (CP1)
 > ¿Qué problema real resuelven? ¿Quién es el cliente o usuario? ¿Por qué importa? ¿Cómo sabremos que la solución funciona (métricas de éxito)?
 
-<texto>
+> ¿Qué problema real resuelven?
+ 
+En el Perú, las decisiones de política económica y planificación empresarial necesitan información oportuna sobre la evolución de los sectores productivos.
+
+Sin embargo, los pronósticos del PBI suelen concentrarse en el comportamiento agregado de la economía, lo que puede ocultar diferencias importantes entre sectores como:
+
+- Agricultura.
+- Pesca.
+- Minería e hidrocarburos.
+- Manufactura.
+- Electricidad, gas y agua.
+- Construcción.
+- Comercio.
+- Transporte y almacenamiento.
+- Alojamiento y restaurantes.
+- Telecomunicaciones.
+- Servicios financieros.
+- Otros servicios.
+
+Por ejemplo, el crecimiento del PBI nacional podría coexistir con una contracción del sector manufacturero o pesquero. Por ello, disponer de pronósticos desagregados permitiría identificar anticipadamente estas diferencias.
+
+### Problema de investigación propuesto:
+
+La limitada disponibilidad de modelos predictivos comparativos que permitan pronosticar con precisión el comportamiento futuro del PBI de los diferentes sectores productivos del Perú, aprovechando información económica histórica y técnicas modernas de inteligencia artificial.
+
+> ¿Quién es el cliente o usuario?
+El MEF, INEI, PRODUCE, MINEM, MIDAGRI, empresas privadas, investigadores y universidades.
+
+> ¿Por qué importa?
+La investigación tiene cuatro aportes:
+1. Económico: anticipar expansiones y contracciones de los sectores productivos.
+2. Metodológico: comparar modelos estadísticos, ML, DL y Transformers bajo un mismo protocolo experimental.
+3. Tecnológico: implementar un sistema automatizado de pronóstico económico.
+4. Social: contribuir a una mejor planificación de políticas públicas y decisiones de inversión.
+
+> ¿Cómo sabremos que la solución funciona (métricas de éxito)?
+Se recomienda utilizar dos grupos de métricas:
+A. Métricas de precisión predictiva
+
 
 **PEAS del agente/aplicación**
 
