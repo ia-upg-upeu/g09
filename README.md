@@ -59,6 +59,14 @@ B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para dif
 | Desempeño | Entorno | Actuadores | Sensores |
 |---|---|---|---|
 | <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+| MAE, RMSE, MASE y sMAPE de los pronósticos. | Plataforma web del Observatorio Inteligente del PBI Sectorial del Perú. | Generación de pronósticos del PBI por sector económico. | Series históricas del PBI sectorial del BCRP. |
+| <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+| <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+| <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+| <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+| <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+
+
 
 ## 2. Artículo científico base (CP1 · validado por el profesor)
 > Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
