@@ -66,14 +66,13 @@ B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para dif
 | Precisión y pertinencia de las respuestas del asistente inteligente. | Repositorio documental del BCRP. | Generación de respuestas mediante LLM y RAG, incluyendo referencias a documentos oficiales. | Informes técnicos, boletines estadísticos, reportes económicos y documentos oficiales indexados en la base vectorial. |
 | Trazabilidad, confiabilidad y ausencia de fuga de información. | Infraestructura de procesamiento, almacenamiento y despliegue de modelos predictivos. | Recuperación de documentos, generación de explicaciones, alertas y recomendaciones analíticas. | Fecha de consulta, horizonte de pronóstico, sector seleccionado, parámetros de los modelos y resultados históricos de evaluación. |
 
-
-
 ## 2. Artículo científico base (CP1 · validado por el profesor)
 > Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
 
-- **Referencia:** <Makridakis, S., Spiliotis, E., & Assimakopoulos, V. (2020). The M4 Competition: 100,000 time series and 61 forecasting methods. International Journal of Forecasting, 36(1), 54–74. https://...>
-- **Idea central:** <La investigación compara 61 métodos de pronóstico aplicados a 100 000 series temporales de diferentes frecuencias, incluyendo métodos estadísticos y técnicas de aprendizaje automático.>
-- **Qué reproducimos o adaptamos:** <En lugar de evaluar series temporales de diferentes dominios, se utilizarán series económicas correspondientes a los sectores productivos del Perú.>
+- **Referencia:** Makridakis, S., Spiliotis, E., & Assimakopoulos, V. (2020). The M4 Competition: 100,000 time series and 61 forecasting methods. International Journal of Forecasting, 36(1), 54–74.
+- **Enlace (DOI/arXiv):** 10.1016/j.ijforecast.2019.04.014.
+- **Idea central:** La investigación compara 61 métodos de pronóstico aplicados a 100 000 series temporales de diferentes frecuencias, incluyendo métodos estadísticos y técnicas de aprendizaje automático.
+- **Qué reproducimos o adaptamos:** En lugar de evaluar series temporales de diferentes dominios, se utilizará las series económicas del PBI correspondientes a los sectores productivos del Perú.
 
 ## 3. Datos (CP2)
 > Fuente, licencia, tamaño, partición (entrenamiento/validación/prueba), preprocesamiento y riesgos (privacidad, sesgos).
