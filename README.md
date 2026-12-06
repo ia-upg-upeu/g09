@@ -66,6 +66,9 @@ B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para dif
 | Precisión y pertinencia de las respuestas del asistente inteligente. | Repositorio documental del BCRP. | Generación de respuestas mediante LLM y RAG, incluyendo referencias a documentos oficiales. | Informes técnicos, boletines estadísticos, reportes económicos y documentos oficiales indexados en la base vectorial. |
 | Trazabilidad, confiabilidad y ausencia de fuga de información. | Infraestructura de procesamiento, almacenamiento y despliegue de modelos predictivos. | Recuperación de documentos, generación de explicaciones, alertas y recomendaciones analíticas. | Fecha de consulta, horizonte de pronóstico, sector seleccionado, parámetros de los modelos y resultados históricos de evaluación. |
 
+#### Desarrollo del agente RAG como producto tecnológico
+El agente debe consultar los pronósticos reales generados por los modelos y fundamentar sus explicaciones en documentos oficiales del INEI, BCRP y MEF.
+
 ## 2. Artículo científico base (CP1 · validado por el profesor)
 > Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
 
