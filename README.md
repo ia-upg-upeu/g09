@@ -38,7 +38,7 @@ Por lo tanto, el problema de investigación propuesto es: "La limitada disponibi
 
 #### ¿Quién es el cliente o usuario?
 
-El MEF, INEI, PRODUCE, MINEM, MIDAGRI, empresas privadas, investigadores y universidades.
+Los clientes son el MEF, INEI, PRODUCE, MINEM, MIDAGRI, empresas privadas, investigadores y universidades.
 
 #### ¿Por qué importa?
 
