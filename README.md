@@ -66,6 +66,23 @@ B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para dif
 | Precisión y pertinencia de las respuestas del asistente inteligente. | Repositorio documental del BCRP. | Generación de respuestas mediante LLM y RAG, incluyendo referencias a documentos oficiales. | Informes técnicos, boletines estadísticos, reportes económicos y documentos oficiales indexados en la base vectorial. |
 | Trazabilidad, confiabilidad y ausencia de fuga de información. | Infraestructura de procesamiento, almacenamiento y despliegue de modelos predictivos. | Recuperación de documentos, generación de explicaciones, alertas y recomendaciones analíticas. | Fecha de consulta, horizonte de pronóstico, sector seleccionado, parámetros de los modelos y resultados históricos de evaluación. |
 
+#### Modelos Predictivos
+A. Transformers especializados en series temporales: 
+- Temporal Fusion Transformer (TFT) https://github.com/google-research/google-research/tree/master/tft
+- Informer https://github.com/zhouhaoyi/Informer2020
+- Autoformer https://github.com/thuml/Autoformer
+- FEDformer https://github.com/MAZiqing/FEDformer
+- PatchTST https://github.com/yuqinie98/PatchTST
+- iTransformer https://github.com/thuml/iTransformer
+
+B. Modelos fundacionales preentrenados: 
+- TimesFM https://huggingface.co/google/timesfm-2.0-500m-pytorch
+- Chronos https://huggingface.co/amazon/chronos-t5-small
+- MOIRAI https://huggingface.co/Salesforce/moirai-1.0-R-small
+- Lag-Llama https://huggingface.co/time-series-foundation-models/Lag-Llama
+- Timer https://github.com/thuml/Large-Time-Series-Model
+- MOMENT https://huggingface.co/AutonLab/MOMENT-1-large
+
 #### Desarrollo del agente RAG como producto tecnológico
 El agente debe consultar los pronósticos reales generados por los modelos y fundamentar sus explicaciones en documentos oficiales del INEI, BCRP y MEF.
 
