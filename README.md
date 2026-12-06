@@ -6,8 +6,8 @@
 | | |
 |---|---|
 | **Grupo** | G9 |
-| **Integrantes** | <Richard Fernández (@richardfernandezv-git)> |
-| **Cliente** | <Real> |
+| **Integrantes** | Richard Fernández (@richardfernandezv-git) |
+| **Cliente** | MEF |
 | **Modalidad** | <texto / imagen / multimodal> |
 | **Estado** | CP1 X · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
 
