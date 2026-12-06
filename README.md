@@ -69,10 +69,20 @@ B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para dif
 ## 2. Artículo científico base (CP1 · validado por el profesor)
 > Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
 
-- **Referencia:** Makridakis, S., Spiliotis, E., & Assimakopoulos, V. (2020). The M4 Competition: 100,000 time series and 61 forecasting methods. International Journal of Forecasting, 36(1), 54–74.
-- **Enlace (DOI/arXiv):** 10.1016/j.ijforecast.2019.04.014.
+- **Referencia 1:** Makridakis, S., Spiliotis, E., & Assimakopoulos, V. (2020). The M4 Competition: 100,000 time series and 61 forecasting methods. International Journal of Forecasting, 36(1), 54–74.
+- **Enlace (DOI/arXiv):** 10.1016/j.ijforecast.2019.04.014
 - **Idea central:** La investigación compara 61 métodos de pronóstico aplicados a 100 000 series temporales de diferentes frecuencias, incluyendo métodos estadísticos y técnicas de aprendizaje automático.
 - **Qué reproducimos o adaptamos:** En lugar de evaluar series temporales de diferentes dominios, se utilizará las series económicas del PBI correspondientes a los sectores productivos del Perú.
+
+- **Referencia 2:** Ansari, A. F., et al. (2024). Chronos: Learning the Language of Time Series. Transactions on Machine Learning Research.
+- **Enlace (DOI/arXiv):** https://www.amazon.science/publications/chronos-learning-the-language-of-time-series
+- **Idea central:** Propone transformar los valores de las series temporales en tokens y utilizar arquitecturas Transformer preentrenadas para realizar pronósticos probabilísticos.
+- **Qué reproducimos o adaptamos:** Evaluación de modelos preentrenados sin entrenamiento adicional, pronósticos zero-shot y evaluación de la transferencia de conocimiento hacia series económicas peruanas.
+
+- **Referencia 3:** Das, A., et al. (2024). A decoder-only foundation model for time-series forecasting. ICML 2024.
+- **Enlace (DOI/arXiv):** https://arxiv.org/pdf/2310.10688
+- **Idea central:** La investigación propone un modelo fundacional basado en Transformers, preentrenado con aproximadamente 100 mil millones de observaciones temporales. Su evaluación incluye pronósticos zero-shot.
+- **Qué reproducimos o adaptamos:** Evaluar si un modelo preentrenado con series temporales de múltiples dominios puede generalizar a los indicadores económicos sectoriales del Perú.
 
 ## 3. Datos (CP2)
 > Fuente, licencia, tamaño, partición (entrenamiento/validación/prueba), preprocesamiento y riesgos (privacidad, sesgos).
