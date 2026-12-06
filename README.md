@@ -35,21 +35,22 @@ Sin embargo, los pronósticos del PBI suelen concentrarse en el comportamiento a
 
 Por ejemplo, el crecimiento del PBI nacional podría coexistir con una contracción del sector manufacturero o pesquero. Por ello, disponer de pronósticos desagregados permitiría identificar anticipadamente estas diferencias.
 
-### Problema de investigación propuesto:
+Por lo tanto, el problema de investigación propuesto es: "La limitada disponibilidad de modelos predictivos comparativos que permitan pronosticar con precisión el comportamiento futuro del PBI de los diferentes sectores productivos del Perú, aprovechando información económica histórica y técnicas modernas de inteligencia artificial."
 
-La limitada disponibilidad de modelos predictivos comparativos que permitan pronosticar con precisión el comportamiento futuro del PBI de los diferentes sectores productivos del Perú, aprovechando información económica histórica y técnicas modernas de inteligencia artificial.
+#### ¿Quién es el cliente o usuario?
 
-> ¿Quién es el cliente o usuario?
 El MEF, INEI, PRODUCE, MINEM, MIDAGRI, empresas privadas, investigadores y universidades.
 
-> ¿Por qué importa?
+#### ¿Por qué importa?
+
 La investigación tiene cuatro aportes:
 1. Económico: anticipar expansiones y contracciones de los sectores productivos.
 2. Metodológico: comparar modelos estadísticos, ML, DL y Transformers bajo un mismo protocolo experimental.
 3. Tecnológico: implementar un sistema automatizado de pronóstico económico.
 4. Social: contribuir a una mejor planificación de políticas públicas y decisiones de inversión.
 
-> ¿Cómo sabremos que la solución funciona (métricas de éxito)?
+#### ¿Cómo sabremos que la solución funciona (métricas de éxito)?
+
 Se recomienda utilizar dos grupos de métricas:
 A. Métricas de precisión predictiva: MAE, RMSE, MAPE, sMAPE, MASE.
 B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para diferentes horizontes: 1, 3, 6 y 12 meses.
