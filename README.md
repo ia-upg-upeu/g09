@@ -74,10 +74,12 @@ B. Métricas de utilidad del sistema: Capacidad de generar pronósticos para dif
 - **Idea central:** La investigación compara 61 métodos de pronóstico aplicados a 100 000 series temporales de diferentes frecuencias, incluyendo métodos estadísticos y técnicas de aprendizaje automático.
 - **Qué reproducimos o adaptamos:** En lugar de evaluar series temporales de diferentes dominios, se utilizará las series económicas del PBI correspondientes a los sectores productivos del Perú.
 
+
 - **Referencia 2:** Ansari, A. F., et al. (2024). Chronos: Learning the Language of Time Series. Transactions on Machine Learning Research.
 - **Enlace (DOI/arXiv):** https://www.amazon.science/publications/chronos-learning-the-language-of-time-series
 - **Idea central:** Propone transformar los valores de las series temporales en tokens y utilizar arquitecturas Transformer preentrenadas para realizar pronósticos probabilísticos.
 - **Qué reproducimos o adaptamos:** Evaluación de modelos preentrenados sin entrenamiento adicional, pronósticos zero-shot y evaluación de la transferencia de conocimiento hacia series económicas peruanas.
+
 
 - **Referencia 3:** Das, A., et al. (2024). A decoder-only foundation model for time-series forecasting. ICML 2024.
 - **Enlace (DOI/arXiv):** https://arxiv.org/pdf/2310.10688
