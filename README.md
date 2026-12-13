@@ -111,12 +111,45 @@ El agente debe consultar los pronósticos reales generados por los modelos y fun
 > Fuente, licencia, tamaño, partición (entrenamiento/validación/prueba), preprocesamiento y riesgos (privacidad, sesgos).
 > **Los datos completos no van al repositorio**: dejen aquí el enlace y las instrucciones de descarga (ver `data/README.md`).
 
+#### Fuente
+La información del BCRP incluye PBI trimestral por actividad económica desde 2007. Link: https://estadisticas.bcrp.gob.pe/estadisticas/series/trimestrales/pbi-millones-de-soles-constantes-de-2007
+
+#### Licencia
+No existe restricciones de licencia.
+
+#### Tamaño
+Si se utiliza el periodo 2007-I a 2026-III, se tendría 79 observaciones trimestrales por cada serie sectorial. Con 8 actividades económicas sen tendría 632 registros.
+
+### Partición (entrenamiento/validación/prueba)
+Al tratarse de series temporales, no debe utilizarse una partición aleatoria convencional, se realiza una partición cronológica o secuencial. Por ejemplo:
+
+- 65% => Entrenamiento 2007–2019
+- 15% => Validación 2020–2022
+- 20% => Prueba 2023–2026
+
+### Preprocesamiento
+
+1. Identificación de valores faltantes.
+2. Tratamiento de valores atípicos, sin eliminar automáticamente las crisis económicas.
+3. Verificación de cambios metodológicos y revisiones estadísticas.
+4. Transformación logarítmica cuando corresponda.
+5. Diferenciación para modelos que la requieran.
+6. Estandarización de variables utilizando exclusivamente parámetros del entrenamiento.
+7. Creación de variables rezagadas.
+8. Creación de variables temporales y estacionales.
+
+### Resgos (privacidad, sesgos)
+
+- COVID-19	=> Analizarlo como periodo extraordinario, no eliminarlo automáticamente.
+- Diferencias => sectoriales	Evaluar los resultados por actividad económica.
+
 ## 4. Línea base (CP2)
 > Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
 
-| Modelo | Métrica 1 | Métrica 2 | Observaciones |
-|---|---|---|---|
-| <modelo base> | | | |
+| Modelo | RMSE | MAE | MAPE | IEC | Observaciones |
+| Informer |---|---|---|
+| Chronos |---|---|---|
+| <modelo base: Temporal Fusion Transformer> | | | |
 
 ## 5. Mejora sobre la línea base (CP3)
 > Contribución de ajuste o mejora **acordada con el profesor**. No tiene que ser LoRA: puede ser ajuste fino (completo o eficiente), ingeniería de prompts, RAG, aumento o curaduría de datos, destilación, cambio de arquitectura u otra propuesta justificada. Describan qué hicieron, los parámetros principales y la comparación con la línea base. Detalles en `docs/experiments.md`.
