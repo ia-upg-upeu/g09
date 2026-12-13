@@ -147,6 +147,7 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 > Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
 
 | Modelo | RMSE | MAE | MAPE | IEC | Observaciones |
+|---|---|---|---|---|---|
 | Informer |---|---|---|---|---|
 | Chronos |---|---|---|---|---|
 | Modelo base: Temporal Fusion Transformer |---|---|---|---|---|
