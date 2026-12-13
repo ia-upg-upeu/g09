@@ -141,7 +141,7 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 ### Resgos (privacidad, sesgos)
 
 - COVID-19	=> Analizarlo como periodo extraordinario, no eliminarlo automáticamente.
-- Diferencias => sectoriales	Evaluar los resultados por actividad económica.
+- Diferencias sectoriales	=> Evaluar los resultados por actividad económica.
 
 ## 4. Línea base (CP2)
 > Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
