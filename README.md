@@ -147,9 +147,9 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 > Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
 
 | Modelo | RMSE | MAE | MAPE | IEC | Observaciones |
-| Informer |---|---|---|
-| Chronos |---|---|---|
-| <modelo base: Temporal Fusion Transformer> | | | |
+| Informer |---|---|---|---|---|
+| Chronos |---|---|---|---|---|
+| Modelo base: Temporal Fusion Transformer |---|---|---|---|---|
 
 ## 5. Mejora sobre la línea base (CP3)
 > Contribución de ajuste o mejora **acordada con el profesor**. No tiene que ser LoRA: puede ser ajuste fino (completo o eficiente), ingeniería de prompts, RAG, aumento o curaduría de datos, destilación, cambio de arquitectura u otra propuesta justificada. Describan qué hicieron, los parámetros principales y la comparación con la línea base. Detalles en `docs/experiments.md`.
