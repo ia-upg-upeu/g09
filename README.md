@@ -161,10 +161,12 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 
 - **Mejora acordada:** <descripción y fecha del acuerdo con el profesor>
 
-| Modelo / versión | Métrica 1 | Métrica 2 | Δ vs. línea base |
-|---|---|---|---|
-| Línea base | | | |
-| Con la mejora | | | |
+| Modelo / versión | Métrica 1: IEC | Δ vs. línea base |
+|---|---|---|
+| Línea base | 0.755306 | 0 |
+| Con la mejora | 0.862705 | -0.107399 |
+
+Con la mejora, el indicador disminuyó en 0.107399 puntos (12.45 %) respecto a la línea base.
 
 ## 6. Aplicación con LLM/VLM: RAG y/o agentes (CP4)
 > Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
