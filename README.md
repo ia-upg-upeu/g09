@@ -174,7 +174,7 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 
 - **Mejora acordada:** <descripción y fecha del acuerdo con el profesor>
 
-| Modelo / versión | Métrica 1: IEC | Δ vs. línea base |
+| Modelo / versión | Métrica: IEC | Δ vs. línea base |
 |---|---|---|
 | Línea base | 0.756182 | 0 |
 | Con la mejora | 0.862705 | -0.106523 |
