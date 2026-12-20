@@ -107,6 +107,15 @@ El agente debe consultar los pronósticos reales generados por los modelos y fun
 - **Idea central:** La investigación propone un modelo fundacional basado en Transformers, preentrenado con aproximadamente 100 mil millones de observaciones temporales. Su evaluación incluye pronósticos zero-shot.
 - **Qué reproducimos o adaptamos:** Evaluar si un modelo preentrenado con series temporales de múltiples dominios puede generalizar a los indicadores económicos sectoriales del Perú.
 
+#### Otras referencias
+- **Hamiane y Ghanou (2026)** propusieron un modelo híbrido de Deep Learning basado en **Redes Neuronales Recurrentes (RNN) y Redes de Memoria a Largo Plazo (LSTM)** para la predicción trimestral del PIB de Marruecos, el cual superó a los modelos individuales según métricas como MSE, MAE, MAPE y R².
+
+- **Monteiro et al. (2026)** analizaron el uso de **modelos de Machine Learning como Redes Neuronales Artificiales** para predecir el PBI durante la crisis generada por la pandemia de COVID-19, destacando como herramienta de apoyo durante periodos de crisis.
+
+- **Kaya y Özkan (2025)** realizaron un estudio comparativo para evaluar la capacidad predictiva de los modelos tradicionales y algoritmos de Machine Learning en la estimación del PBI de Turquía durante el periodo 1991-2020. Los resultados evidenciaron que los modelos basados en Machine Learning superaron al enfoque tradicional, **destacando el modelo XGBoost como el modelo con mayor precisión predictiva.**
+
+- **Mabrook y Redh (2025)** realizaron una comparación de diferentes técnicas de Machine Learning, Deep Learning y Transformer para estimar el Producto Interno Bruto de Irak. **Evaluaron modelos como LightGBM, Transformer, CatBoost, Temporal Fusion Transformer y Temporal Convolutional Network**, siendo el modelo LightGBM el que obtuvo el mejor rendimiento, alcanzando menores niveles de error.
+
 ## 3. Datos (CP2)
 > Fuente, licencia, tamaño, partición (entrenamiento/validación/prueba), preprocesamiento y riesgos (privacidad, sesgos).
 > **Los datos completos no van al repositorio**: dejen aquí el enlace y las instrucciones de descarga (ver `data/README.md`).
