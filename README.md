@@ -146,11 +146,15 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 ## 4. Línea base (CP2)
 > Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
 
-| Modelo | RMSE | MAE | MAPE | IEC | Observaciones |
+| Modelo | RMSE | MAE | MAPE (%) | IEC | Observaciones |
 |---|---|---|---|---|---|
+| XGBoost |4727.80|3961.57|0.025843|0.756182|---|
+| LightGBM |8931.02|8639.55|0.057228|0.763476|---|
+| TCN |39408.64|38616.94|0.257209|0.801134|---|
+| Transformer	|124053.89|123881.04|0.820948|0.862705|---|
 | Informer |---|---|---|---|---|
 | Chronos |---|---|---|---|---|
-| Modelo base: Temporal Fusion Transformer |---|---|---|---|---|
+| Modelo base: RandomForest |4578.50|3464.24|0.022215|0.755306|---|
 
 ## 5. Mejora sobre la línea base (CP3)
 > Contribución de ajuste o mejora **acordada con el profesor**. No tiene que ser LoRA: puede ser ajuste fino (completo o eficiente), ingeniería de prompts, RAG, aumento o curaduría de datos, destilación, cambio de arquitectura u otra propuesta justificada. Describan qué hicieron, los parámetros principales y la comparación con la línea base. Detalles en `docs/experiments.md`.
