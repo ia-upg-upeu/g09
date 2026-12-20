@@ -165,6 +165,39 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 ## 6. Aplicación con LLM/VLM: RAG y/o agentes (CP4)
 > Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
 
+### Arquitectura
+La solución tendrá dos componentes principales:
+1. Motor predictivo: ejecuta los modelos de ML y DL.
+2. Asistente económico inteligente: utiliza RAG y un LLM para interpretar resultados y responder preguntas.
+
+### Componentes
+| Componente | Herramienta | 
+|---|---|
+| Interfaz web | Streamlit | |
+| Procesamiento | Python, Pandas, NumPy | |
+| Modelos predictivos | Statsmodels, Scikit-learn, PyTorch | |
+| Modelos fundacionales | TimesFM, Chronos | |
+| LLM | Modelo instructivo con capacidad de razonamiento | |
+| Embeddings | Modelo de embeddings multilingüe | |
+| Base vectorial | FAISS o Chroma | |
+| RAG | LangChain o LlamaIndex | |
+
+### Herramientas del agente
+
+El agente debería contar con herramientas específicas:
+
+- consultar_pbi() => Recuperar valores históricos del PBI.
+- generar_pronostico()	=> Ejecutar el modelo predictivo seleccionado.
+- comparar_modelos()	Comparar MAE, RMSE y MASE.
+- analizar_sector()	Obtener el comportamiento de un sector.
+- consultar_documentos()	Recuperar información mediante RAG.
+- generar_grafico()	Construir gráficos de evolución y pronóstico.
+- consultar_fuente()	Recuperar la referencia documental oficial.
+
+### Fuente de documentos del RAG
+
+El RAG debería utilizar documentos oficiales del INEI, BCRP, MEF, etc.
+
 ```
 usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
                    └→ herramientas del agente
