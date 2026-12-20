@@ -221,15 +221,15 @@ El RAG debería utilizar documentos oficiales del INEI, BCRP, MEF, etc.
 ### Ejemplos de uso
 
 - Ejemplo 1. Pronóstico económico
-¿Cuál será el comportamiento del sector manufactura durante los próximos cuatro trimestres?
+**¿Cuál será el comportamiento del sector manufactura durante los próximos cuatro trimestres?**
 El sistema recupera los datos históricos, ejecuta los modelos seleccionados y presenta los pronósticos para los cuatro trimestres siguientes, junto con sus intervalos de predicción y errores históricos.
   
 - Ejemplo 2. Comparación de modelos
-¿Qué modelo presentó menor error en el pronóstico del sector minería?
+**¿Qué modelo presentó menor error en el pronóstico del sector minería?**
 El asistente consulta la tabla experimental y presenta el modelo con menor MAE y RMSE, junto con la diferencia porcentual respecto a la línea base.
     
 - Ejemplo 3. Análisis económico
-¿Qué factores podrían explicar una desaceleración del sector construcción?
+**¿Qué factores podrían explicar una desaceleración del sector construcción?**
 El asistente recupera documentos del MEF, BCRP e INEI y presenta los factores documentados, diferenciando evidencia histórica, interpretación económica y resultados del modelo.
 
 ## 7. Resultados, riesgos y limitaciones (Final)
