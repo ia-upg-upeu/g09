@@ -188,11 +188,11 @@ El agente debería contar con herramientas específicas:
 
 - consultar_pbi() => Recuperar valores históricos del PBI.
 - generar_pronostico()	=> Ejecutar el modelo predictivo seleccionado.
-- comparar_modelos()	Comparar MAE, RMSE y MASE.
-- analizar_sector()	Obtener el comportamiento de un sector.
-- consultar_documentos()	Recuperar información mediante RAG.
-- generar_grafico()	Construir gráficos de evolución y pronóstico.
-- consultar_fuente()	Recuperar la referencia documental oficial.
+- comparar_modelos()	=> Comparar MAE, RMSE y MASE.
+- analizar_sector()	=> Obtener el comportamiento de un sector.
+- consultar_documentos()	=> Recuperar información mediante RAG.
+- generar_grafico()	=> Construir gráficos de evolución y pronóstico.
+- consultar_fuente()	=> Recuperar la referencia documental oficial.
 
 ### Fuente de documentos del RAG
 
