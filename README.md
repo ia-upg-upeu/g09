@@ -165,6 +165,11 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 ## 6. Aplicación con LLM/VLM: RAG y/o agentes (CP4)
 > Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
 
+```
+usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
+                   └→ herramientas del agente
+```
+
 ### Arquitectura
 La solución tendrá dos componentes principales:
 1. Motor predictivo: ejecuta los modelos de ML y DL.
@@ -211,11 +216,6 @@ El asistente consulta la tabla experimental y presenta el modelo con menor MAE y
 - Ejemplo 3. Análisis económico
 ¿Qué factores podrían explicar una desaceleración del sector construcción?
 El asistente recupera documentos del MEF, BCRP e INEI y presenta los factores documentados, diferenciando evidencia histórica, interpretación económica y resultados del modelo.
-
-```
-usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
-                   └→ herramientas del agente
-```
 
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
