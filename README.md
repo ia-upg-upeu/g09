@@ -157,6 +157,8 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 |---|---|---|---|---|---|
 | XGBoost |4727.80|3961.57|0.025843|0.756182|---|
 | LightGBM |8931.02|8639.55|0.057228|0.763476|---|
+| Catboost |3508.58|2636.95|0.017321|0.754091|---|
+| LSTM |149357.09|149213.55|0.989211|0.874319|---|
 | TCN |39408.64|38616.94|0.257209|0.801134|---|
 | Transformer	|124053.89|123881.04|0.820948|0.862705|---|
 | Informer |---|---|---|---|---|
@@ -170,10 +172,10 @@ Al tratarse de series temporales, no debe utilizarse una partición aleatoria co
 
 | Modelo / versión | Métrica 1: IEC | Δ vs. línea base |
 |---|---|---|
-| Línea base | 0.755306 | 0 |
-| Con la mejora | 0.862705 | -0.107399 |
+| Línea base | 0.756182 | 0 |
+| Con la mejora | 0.862705 | -0.106523 |
 
-Con la mejora, el indicador disminuyó en 0.107399 puntos (12.45 %) respecto a la línea base.
+Con la mejora, el indicador disminuyó en 0.106523 puntos respecto a la línea base.
 
 ## 6. Aplicación con LLM/VLM: RAG y/o agentes (CP4)
 > Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
